@@ -1,0 +1,10 @@
+*.py text diff=python
+*.pyw text diff=python
+*.md text
+*.txt text
+*.png binary
+*.ico binary
+*.exe binary
+*.7z binary
+*.whl binary
+*.zip binary

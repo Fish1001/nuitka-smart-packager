@@ -1,0 +1,7 @@
+upx_v5.0.2.exe
+
+Nuitka_v2.8.10.zip
+
+python_v3.10.11.exe
+
+mingw64-GCC_v13.2.0.zip
